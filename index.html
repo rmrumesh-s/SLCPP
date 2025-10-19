@@ -1,0 +1,1168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sri Lanka Sri Lanka College of Pharmacy Professionals</title>
+    <style>
+        /* Reset and Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        :root {
+            --primary: #0056b3;
+            --secondary: #004494;
+            --accent: #00a8e8;
+            --light: #f8f9fa;
+            --dark: #212529;
+            --gray: #6c757d;
+            --success: #28a745;
+            --card-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+            --transition: all 0.3s ease;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #f5f7fa;
+            color: var(--dark);
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        section {
+            padding: 80px 0;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            margin-bottom: 1rem;
+            font-weight: 600;
+            line-height: 1.2;
+        }
+
+        h2 {
+            font-size: 2.2rem;
+            text-align: center;
+            margin-bottom: 3rem;
+            color: var(--primary);
+            position: relative;
+        }
+
+        h2:after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: var(--accent);
+            margin: 10px auto;
+            border-radius: 2px;
+        }
+
+        p {
+            margin-bottom: 1rem;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition);
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 28px;
+            background: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: 500;
+            transition: var(--transition);
+            text-align: center;
+        }
+
+        .btn:hover {
+            background: var(--secondary);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid var(--primary);
+            color: var(--primary);
+        }
+
+        .btn-outline:hover {
+            background: var(--primary);
+            color: white;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-header p {
+            max-width: 700px;
+            margin: 0 auto;
+            color: var(--gray);
+        }
+
+        /* 3D Card Styles */
+        .card-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--card-shadow);
+            transition: var(--transition);
+            transform-style: preserve-3d;
+            perspective: 1000px;
+            position: relative;
+        }
+
+        .card:hover {
+            transform: translateY(-10px) rotateX(5deg);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .card-content {
+            padding: 25px;
+        }
+
+        .card-icon {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+        }
+
+        /* Header Styles */
+        header {
+            background: white;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo img {
+            height: 50px;
+            margin-right: 10px;
+        }
+
+        .logo h1 {
+            font-size: 1.5rem;
+            margin-bottom: 0;
+            color: var(--primary);
+        }
+
+        .nav-menu {
+            display: flex;
+        }
+
+        .nav-menu li {
+            margin-left: 25px;
+        }
+
+        .nav-menu a {
+            font-weight: 500;
+            color: var(--dark);
+            position: relative;
+        }
+
+        .nav-menu a:after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary);
+            transition: var(--transition);
+        }
+
+        .nav-menu a:hover:after {
+            width: 100%;
+        }
+
+        .nav-toggle {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 100px 0;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 2rem;
+        }
+
+        .hero-btns {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .hero-btns .btn {
+            background: white;
+            color: var(--primary);
+        }
+
+        .hero-btns .btn-outline {
+            background: transparent;
+            border: 2px solid white;
+            color: white;
+        }
+
+        .hero-btns .btn:hover {
+            background: var(--accent);
+            color: white;
+        }
+
+        /* News Slider */
+        .news-slider {
+            position: relative;
+            overflow: hidden;
+            margin-bottom: 50px;
+        }
+
+        .slider-container {
+            display: flex;
+            transition: transform 0.5s ease;
+        }
+
+        .slide {
+            min-width: 100%;
+            padding: 30px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: var(--card-shadow);
+        }
+
+        .slide h3 {
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+
+        .slide-date {
+            color: var(--gray);
+            font-size: 0.9rem;
+            margin-bottom: 15px;
+        }
+
+        .slider-nav {
+            display: flex;
+            justify-content: center;
+            margin-top: 20px;
+        }
+
+        .slider-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: #ddd;
+            margin: 0 5px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .slider-dot.active {
+            background: var(--primary);
+        }
+
+        /* Events Section */
+        .events-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 30px;
+        }
+
+        .event-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--card-shadow);
+            transition: var(--transition);
+        }
+
+        .event-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .event-date {
+            background: var(--primary);
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .event-date .day {
+            font-size: 2rem;
+            font-weight: 700;
+        }
+
+        .event-date .month {
+            font-size: 1rem;
+            text-transform: uppercase;
+        }
+
+        .event-details {
+            padding: 20px;
+        }
+
+        .event-details h3 {
+            margin-bottom: 10px;
+        }
+
+        .event-meta {
+            display: flex;
+            margin-bottom: 15px;
+            color: var(--gray);
+            font-size: 0.9rem;
+        }
+
+        .event-meta span {
+            margin-right: 15px;
+        }
+
+        /* Quick Links */
+        .quick-links {
+            background: var(--light);
+        }
+
+        .quick-links-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .quick-link-card {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: var(--card-shadow);
+            transition: var(--transition);
+        }
+
+        .quick-link-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .quick-link-card i {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+
+        /* About Us Section */
+        .about-section {
+            background: white;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .about-card {
+            background: #e6f2ff;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            transition: var(--transition);
+            transform-style: preserve-3d;
+            perspective: 1000px;
+        }
+
+        .about-card:hover {
+            transform: translateY(-10px) rotateX(5deg);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .about-card h3 {
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+
+        /* Membership Section */
+        .membership-section {
+            background: #f8f9fa;
+        }
+
+        .membership-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .membership-card {
+            background: white;
+            border: 1px solid #e9ecef;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            transition: var(--transition);
+            transform-style: preserve-3d;
+            perspective: 1000px;
+        }
+
+        .membership-card:hover {
+            transform: translateY(-10px) rotateX(5deg);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .membership-card h3 {
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+
+        /* Programs Section */
+        .programs-section {
+            background: white;
+        }
+
+        .programs-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .program-card {
+            background: #e6f2ff;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            transition: var(--transition);
+            transform-style: preserve-3d;
+            perspective: 1000px;
+        }
+
+        .program-card:hover {
+            transform: translateY(-10px) rotateX(5deg);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .program-card h3 {
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+
+        /* Advocacy Section */
+        .advocacy-section {
+            background: white;
+        }
+
+        .advocacy-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .advocacy-card {
+            background: #e6f2ff;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            transition: var(--transition);
+            transform-style: preserve-3d;
+            perspective: 1000px;
+        }
+
+        .advocacy-card:hover {
+            transform: translateY(-10px) rotateX(5deg);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .advocacy-card h3 {
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+
+        /* News Section */
+        .news-section {
+            background: #f8f9fa;
+        }
+
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .news-card {
+            background: white;
+            border: 1px solid #e9ecef;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            transition: var(--transition);
+            transform-style: preserve-3d;
+            perspective: 1000px;
+        }
+
+        .news-card:hover {
+            transform: translateY(-10px) rotateX(5deg);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .news-card h3 {
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+
+        /* Contact Section */
+        .contact-section {
+            background: white;
+        }
+
+        .contact-form {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group input, .form-group textarea {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 1rem;
+            transition: var(--transition);
+        }
+
+        .form-group input:focus, .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 2px rgba(0, 86, 179, 0.2);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 150px;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--dark);
+            color: white;
+            padding: 60px 0 20px;
+        }
+
+        .footer-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-col h3 {
+            color: white;
+            margin-bottom: 20px;
+            font-size: 1.2rem;
+        }
+
+        .footer-col ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer-col ul li a:hover {
+            color: var(--accent);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .social-links a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            transition: var(--transition);
+        }
+
+        .social-links a:hover {
+            background: var(--accent);
+            transform: translateY(-3px);
+        }
+
+        .newsletter-form {
+            display: flex;
+            margin-top: 15px;
+        }
+
+        .newsletter-form input {
+            flex: 1;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 4px 0 0 4px;
+        }
+
+        .newsletter-form button {
+            background: var(--primary);
+            color: white;
+            border: none;
+            padding: 0 15px;
+            border-radius: 0 4px 4px 0;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .newsletter-form button:hover {
+            background: var(--secondary);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .nav-menu {
+                position: fixed;
+                top: 70px;
+                left: -100%;
+                width: 100%;
+                height: calc(100vh - 70px);
+                background: white;
+                flex-direction: column;
+                align-items: center;
+                padding-top: 50px;
+                transition: var(--transition);
+                box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+            }
+
+            .nav-menu.active {
+                left: 0;
+            }
+
+            .nav-menu li {
+                margin: 15px 0;
+            }
+
+            .nav-toggle {
+                display: block;
+            }
+
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            section {
+                padding: 60px 0;
+            }
+
+            h2 {
+                font-size: 1.8rem;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero-btns {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .hero-btns .btn {
+                width: 100%;
+                max-width: 250px;
+                margin-bottom: 10px;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <!-- Placeholder for logo -->
+                <div style="width: 50px; height: 50px; background: var(--primary); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold;">SLCPP</div>
+                <h1>Sri Lanka College of Pharmacy Professionals</h1>
+            </div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#membership">Membership</a></li>
+                    <li><a href="#programs">Programs & Education</a></li>
+                    <li><a href="#resources">Resources</a></li>
+                    <li><a href="#events">Events</a></li>
+                    <li><a href="#advocacy">Advocacy & Policy</a></li>
+                    <li><a href="#news">News & Blog</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#login" class="btn btn-outline">Member Login</a></li>
+                </ul>
+                <div class="nav-toggle">☰</div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <h1>Advancing Pharmacy Practice Through Excellence</h1>
+            <p>The Sri Lanka College of Pharmacy Professionals is dedicated to advancing the pharmacy profession through education, advocacy, and professional development.</p>
+            <div class="hero-btns">
+                <a href="#membership" class="btn">Become a Member</a>
+                <a href="#events" class="btn btn-outline">Upcoming Events</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- News Section -->
+    <section>
+        <div class="container">
+            <h2>Latest News & Announcements</h2>
+            <div class="news-slider">
+                <div class="slider-container">
+                    <div class="slide">
+                        <h3>New Continuing Education Program Launch</h3>
+                        <div class="slide-date">October 15, 2025</div>
+                        <p>We are excited to announce the launch of our new continuing education program focused on emerging trends in pharmaceutical care. This program offers 15 credit hours and is available to all members.</p>
+                        <a href="#" class="btn">Read More</a>
+                    </div>
+                    <div class="slide">
+                        <h3>Annual Conference Registration Now Open</h3>
+                        <div class="slide-date">October 5, 2025</div>
+                        <p>Registration for our 2026 Annual Conference is now open. Join us in Colombo for three days of networking, education, and professional development.</p>
+                        <a href="#" class="btn">Register Now</a>
+                    </div>
+                    <div class="slide">
+                        <h3>New Research Grant Opportunities</h3>
+                        <div class="slide-date">September 28, 2025</div>
+                        <p>The College is now accepting applications for our 2026 Research Grants. Up to LKR50,000 available for innovative pharmacy practice research.</p>
+                        <a href="#" class="btn">Learn More</a>
+                    </div>
+                </div>
+                <div class="slider-nav">
+                    <div class="slider-dot active"></div>
+                    <div class="slider-dot"></div>
+                    <div class="slider-dot"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section id="events">
+        <div class="container">
+            <h2>Upcoming Events</h2>
+            <p class="text-center" style="max-width: 800px; margin: 0 auto 2rem; color: var(--gray);">
+                Stay connected through national conferences, symposiums, webinars, and local meetups hosted by CPP to foster knowledge exchange and professional networking.
+            </p>
+            <div class="events-container">
+                <div class="event-card">
+                    <div class="event-date">
+                        <div class="day">05</div>
+                        <div class="month">Nov</div>
+                    </div>
+                    <div class="event-details">
+                        <h3>Annual Pharmacy Congress</h3>
+                        <div class="event-meta">
+                            <span>📅 Nov 15-17, 2025</span>
+                            <span>Colombo, Sri Lanka</span>
+                        </div>
+                        <p>A premier gathering of professionals sharing advances in pharmaceutical sciences and healthcare.</p>
+                        <a href="#" class="btn">Learn More</a>
+                    </div>
+                </div>
+                <div class="event-card">
+                    <div class="event-date">
+                        <div class="day">05</div>
+                        <div class="month">Dec</div>
+                    </div>
+                    <div class="event-details">
+                        <h3>Clinical Practice Webinar</h3>
+                        <div class="event-meta">
+                            <span>📅 Dec 5, 2025</span>
+                            <span>Virtual</span>
+                        </div>
+                        <p>Virtual expert-led sessions discussing innovations in patient-centered care.</p>
+                        <a href="#" class="btn">Learn More</a>
+                    </div>
+                </div>
+                <div class="event-card">
+                    <div class="event-date">
+                        <div class="day">20</div>
+                        <div class="month">Jan</div>
+                    </div>
+                    <div class="event-details">
+                        <h3>Student Research Symposium</h3>
+                        <div class="event-meta">
+                            <span>📅 Jan 20-21, 2026</span>
+                            <span>Colombo, Sri lanka</span>
+                        </div>
+                        <p>A platform for young scientists to present research and gain mentorship.</p>
+                        <a href="#" class="btn">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Links Section -->
+    <section class="quick-links">
+        <div class="container">
+            <h2>Quick Links</h2>
+            <div class="quick-links-container">
+                <div class="quick-link-card">
+                    <h3>Membership</h3>
+                    <p>Join our community of pharmacy professionals</p>
+                    <a href="#membership" class="btn">Learn More</a>
+                </div>
+                <div class="quick-link-card">
+                    <h3>Continuing Education</h3>
+                    <p>Advance your skills with our CPD programs</p>
+                    <a href="#programs" class="btn">Explore</a>
+                </div>
+                <div class="quick-link-card">
+                    <h3>Resources</h3>
+                    <p>Access publications, guidelines, and more</p>
+                    <a href="#resources" class="btn">Browse</a>
+                </div>
+                <div class="quick-link-card">
+                    <h3>Advocacy</h3>
+                    <p>Learn about our policy positions and updates</p>
+                    <a href="#advocacy" class="btn">Get Involved</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2>About Us</h2>
+            <p class="text-center" style="max-width: 800px; margin: 0 auto 2rem; color: var(--gray);">
+                The Sri Lanka College of Pharmacy Professionals (SLCPP) unites pharmacists, researchers, educators, and students to promote excellence and ethical standards in pharmaceutical sciences and clinical practice.
+            </p>
+            <div class="about-grid">
+                <div class="about-card">
+                    <h3>Mission</h3>
+                    <p>To enhance pharmacy through education, collaboration, and leadership.</p>
+                </div>
+                <div class="about-card">
+                    <h3>Vision</h3>
+                    <p>To be a globally recognized organization driving excellence and innovation in pharmacy practice.</p>
+                </div>
+                <div class="about-card">
+                    <h3>Values</h3>
+                    <p>Integrity, professionalism, continuous learning, and service to society.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Membership Section -->
+    <section id="membership" class="membership-section">
+        <div class="container">
+            <h2>Membership</h2>
+            <p class="text-center" style="max-width: 800px; margin: 0 auto 2rem; color: var(--gray);">
+                Become part of a growing network of pharmacy professionals. Members gain exclusive access to education programs, policy discussions, and leadership opportunities.
+            </p>
+            <div class="membership-grid">
+                <div class="membership-card">
+                    <h3>Student Member</h3>
+                    <p>For students passionate about advancing pharmacy knowledge and careers.</p>
+                    <a href="#" class="btn">Join Now</a>
+                </div>
+                <div class="membership-card">
+                    <h3>Professional Member</h3>
+                    <p>For registered pharmacists seeking growth, networking, and recognition.</p>
+                    <a href="#" class="btn">Join Now</a>
+                </div>
+                <div class="membership-card">
+                    <h3>Affiliate Member</h3>
+                    <p>For allied professionals and scientists supporting pharmacy advancement.</p>
+                    <a href="#" class="btn">Join Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs & Education Section -->
+    <section id="programs" class="programs-section">
+        <div class="container">
+            <h2>Programs & Education</h2>
+            <p class="text-center" style="max-width: 800px; margin: 0 auto 2rem; color: var(--gray);">
+                We offer professional development programs, workshops, and research opportunities designed to enhance competencies across pharmacy disciplines.
+            </p>
+            <div class="programs-grid">
+                <div class="program-card">
+                    <h3>Continuing Education</h3>
+                    <p>CPD-accredited sessions led by experts in clinical and community pharmacy.</p>
+                </div>
+                <div class="program-card">
+                    <h3>Workshops</h3>
+                    <p>Interactive training on drug design, pharmaceutical care, and technology.</p>
+                </div>
+                <div class="program-card">
+                    <h3>Research Grants</h3>
+                    <p>Funding and mentorship for innovative pharmacy research initiatives.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Advocacy & Policy Section -->
+    <section id="advocacy" class="advocacy-section">
+        <div class="container">
+            <h2>Advocacy & Policy</h2>
+            <p class="text-center" style="max-width: 800px; margin: 0 auto 2rem; color: var(--gray);">
+                SLCPP represents pharmacists in shaping public health policy, advocating for fair legislation, and ensuring that the role of the pharmacist is recognized in healthcare delivery.
+            </p>
+            <div class="advocacy-grid">
+                <div class="advocacy-card">
+                    <h3>Policy Statements</h3>
+                    <p>Official positions and recommendations on national pharmacy and healthcare policies.</p>
+                </div>
+                <div class="advocacy-card">
+                    <h3>Legislative Updates</h3>
+                    <p>Stay informed on the latest changes impacting the pharmacy profession.</p>
+                </div>
+                <div class="advocacy-card">
+                    <h3>Advocacy Campaigns</h3>
+                    <p>Join our ongoing efforts to advance pharmacist-led patient care and education.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- News & Blog Section -->
+    <section id="news" class="news-section">
+        <div class="container">
+            <h2>News & Blog</h2>
+            <p class="text-center" style="max-width: 800px; margin: 0 auto 2rem; color: var(--gray);">
+                Explore the latest updates, articles, and expert opinions from the pharmacy community.
+            </p>
+            <div class="news-grid">
+                <div class="news-card">
+                    <h3>Pharmacy Practice Trends</h3>
+                    <p>A look into evolving roles, technology integration, and patient-centered care in modern pharmacy.</p>
+                    <a href="#" class="btn">Read More</a>
+                </div>
+                <div class="news-card">
+                    <h3>Innovations in Drug Design</h3>
+                    <p>Recent breakthroughs in computational chemistry and AI-driven drug discovery.</p>
+                    <a href="#" class="btn">Read More</a>
+                </div>
+                <div class="news-card">
+                    <h3>Public Health Insights</h3>
+                    <p>The expanding role of pharmacists in disease prevention, vaccination, and community wellness programs.</p>
+                    <a href="#" class="btn">Read More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <p class="text-center" style="max-width: 800px; margin: 0 auto 2rem; color: var(--gray);">
+                We welcome inquiries, collaborations, and membership questions. Reach out to our team for assistance.
+            </p>
+            <div class="contact-form">
+                <form>
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-col">
+                    <h3>Sri Lanka College of Pharmacy Professionals</h3>
+                    <p>Advancing pharmacy practice through education, advocacy, and professional development.</p>
+                    <div class="social-links">
+                        <!-- replaced text links with accessible font icons -->
+                        <a href="https://www.facebook.com/YourPage" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                        <a href="https://twitter.com/YourHandle" target="_blank" rel="noopener" aria-label="Twitter"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+                        <a href="https://www.linkedin.com/company/YourCompany" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+                        <a href="https://www.instagram.com/YourProfile" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#membership">Membership</a></li>
+                        <li><a href="#programs">Programs</a></li>
+                        <li><a href="#resources">Resources</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="#">Publications</a></li>
+                        <li><a href="#">Guidelines</a></li>
+                        <li><a href="#">Career Center</a></li>
+                        <li><a href="#">Research Grants</a></li>
+                        <li><a href="#">FAQs</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to our newsletter for the latest updates and news.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+             <div class="footer-bottom">
+                <p>&copy; <span id="current-year"></span> College of Pharmacy Professionals. All rights reserved.</p>
+                <p><a href="#">Privacy Policy</a> | <a href="#">Terms & Conditions</a> | <a href="#">Disclaimer</a></p>
+            </div>
+        </div>
+    </footer>
+
+   <script>
+        // Mobile Navigation Toggle
+        document.querySelector('.nav-toggle').addEventListener('click', function() {
+            document.querySelector('.nav-menu').classList.toggle('active');
+        });
+
+        // News Slider
+        const sliderContainer = document.querySelector('.slider-container');
+        const slides = document.querySelectorAll('.slide');
+        const dots = document.querySelectorAll('.slider-dot');
+        let currentSlide = 0;
+
+        function showSlide(n) {
+            currentSlide = (n + slides.length) % slides.length;
+            sliderContainer.style.transform = `translateX(-${currentSlide * 100}%)`;
+            
+            // Update active dot
+            dots.forEach((dot, index) => {
+                dot.classList.toggle('active', index === currentSlide);
+            });
+        }
+
+        // Auto slide every 5 seconds
+        setInterval(() => {
+            showSlide(currentSlide + 1);
+        }, 5000);
+
+        // Dot navigation
+        dots.forEach((dot, index) => {
+            dot.addEventListener('click', () => {
+                showSlide(index);
+            });
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Close mobile menu if open
+                    document.querySelector('.nav-menu').classList.remove('active');
+                }
+            });
+        });
+
+        // Set dynamic current year in footer
+        const yearEl = document.getElementById('current-year');
+        if (yearEl) yearEl.textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
